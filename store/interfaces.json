@@ -1,0 +1,11 @@
+{
+  "search-result-pagination": {
+    "component": "Paginator",
+    "content": {
+      "$ref": "app:asylummarketing.component-custom-result-pagination#/definitions/Paginator"
+    }
+  },
+  "search-info-pagination": {
+    "component": "PaginationStatus"
+  }
+}
